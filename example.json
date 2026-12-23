@@ -1,0 +1,25 @@
+{
+  "initial_equity": 1000,
+  "periods_per_year": 12,
+  "periods": [
+    {
+      "timestamp": "2026-01-31T23:59:00Z",
+      "equity": 1100,
+      "reported_return": "0.1"
+    },
+    {
+      "timestamp": "2026-02-28T23:59:00Z",
+      "equity": 1190,
+      "end_flow": 100,
+      "reported_return": "0.081818"
+    },
+    {
+      "timestamp": "2026-03-31T23:59:00Z",
+      "equity": 1249.5,
+      "reported_return": "0.05"
+    }
+  ],
+  "claimed_metrics": {
+    "total_return": "0.25"
+  }
+}
